@@ -1,69 +1,82 @@
-/* LEX JURIS EXPERT & PARTNERS — jetons d'identité
-   Parti pris : « La rigueur d'une étude, la clarté d'un acte bien rédigé. »
-   Sobre, institutionnel, rassurant ; lisible en plein jour sur un téléphone. */
+/* LEX JURIS EXPERT & PARTNERS — jetons d'identité (version « Contemporain lumineux »)
+   Parti pris : « Le droit à portée de main. » Clair, chaleureux, proche ;
+   le marine du logo reste la couleur de confiance, posé sur un fond sable doux. */
 :root {
-  /* Accent — le bleu marine du logo LEX (#283586), relevé sur logo.jpg et les visuels */
-  --accent-50:  #EEF0F8;
-  --accent-100: #DCE0EC;  /* le lavande pâle de la balance en filigrane */
-  --accent-200: #B9C0DC;
-  --accent-300: #8E99C6;
-  --accent-400: #5D6BAA;
-  --accent-500: #3A4996;
+  /* Accent — le bleu marine du logo LEX (#283586) */
+  --accent-50:  #EEF0FA;
+  --accent-100: #DDE2F4;
+  --accent-200: #BCC5E8;
+  --accent-300: #8F9DD3;
+  --accent-400: #5F6FB8;
+  --accent-500: #3B4BA0;
   --accent-600: #283586;  /* bleu LEX */
   --accent-700: #212C6E;
   --accent-800: #1B2458;
   --accent-900: #141B42;
-  --accent-950: #0C1029;
+  --accent-950: #0E1330;
 
-  /* Gris du bandeau « JURISEXPERT & PARTNERS » */
+  /* Chaleur : le sable et une touche soleil */
+  --sable-50:  #FBF8F3;
+  --sable-100: #F4EFE6;   /* fond principal */
+  --sable-200: #EAE2D4;
+  --sable-300: #DCCFB9;
+  --soleil:    #F2B544;   /* petites touches : pastilles, puces */
+  --soleil-doux: #FCEBC7;
+
   --gris-marque: #858585;
   --gris-marque-fonce: #5E5E5E;
 
-  /* Neutres teintés sur le marine */
-  --neutre-50:  #F6F7FA;
-  --neutre-100: #EDEFF4;
-  --neutre-200: #DADDE6;
-  --neutre-300: #BEC2CF;
-  --neutre-400: #9599A8;
-  --neutre-500: #6E7282;
-  --neutre-600: #555968;
-  --neutre-700: #3F4352;
-  --neutre-800: #2A2D3A;
-  --neutre-900: #1A1C26;
+  /* Neutres chauds */
+  --neutre-50:  #FAF8F5;
+  --neutre-100: #F1EEE9;
+  --neutre-200: #E3DED6;
+  --neutre-300: #CBC5BA;
+  --neutre-400: #9C968B;
+  --neutre-500: #736E65;
+  --neutre-600: #57534C;
+  --neutre-700: #3E3B36;
+  --neutre-800: #2A2825;
+  --neutre-900: #1A1917;
 
   /* Sens */
   --succes: #1F7A4D;  --attention: #9A6A00;  --erreur: #B3261E;
-  --whatsapp: #1A7F4B; /* vert WhatsApp assombri pour le contraste du texte blanc */
+  --whatsapp: #1A7F4B;
 
   /* Rôles */
-  --fond: #FFFFFF;
-  --fond-doux: var(--neutre-50);
+  --fond: var(--sable-100);
+  --fond-doux: var(--sable-50);
   --fond-marque: var(--accent-600);
   --surface: #FFFFFF;
   --texte: var(--accent-950);
   --texte-doux: var(--neutre-600);
   --texte-sur-marque: #FFFFFF;
-  --bordure: var(--neutre-200);
+  --bordure: var(--sable-200);
   --bordure-forte: var(--accent-600);
   --action: var(--accent-600);
   --action-survol: var(--accent-800);
   --focus: var(--accent-400);
 
-  /* Typographie — les titres à empattements de la carte de visite, un texte lisible et chaleureux */
-  --police-titre: "Playfair Display", Georgia, "Times New Roman", serif;
-  --police-texte: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
-  --police-etiquette: "Oswald", "Arial Narrow", sans-serif; /* l'écho du « JURISEXPERT » condensé du logo */
-  --corps: 17px;  --ligne: 1.6;
-  --t-xs: 0.8125rem; --t-s: 0.9375rem; --t-m: 1.125rem; --t-l: 1.5rem;
-  --t-xl: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
-  --t-xxl: clamp(2.25rem, 1.4rem + 4vw, 3.75rem);
+  /* Typographie — un sans-serif géométrique et franc ; une italique à empattements pour la devise */
+  --police-titre: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --police-texte: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --police-etiquette: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --police-citation: "Fraunces", Georgia, serif;
+  --corps: 17px;  --ligne: 1.65;
+  --t-xs: 0.8125rem; --t-s: 0.9375rem; --t-m: 1.125rem; --t-l: 1.375rem;
+  --t-xl: clamp(1.75rem, 1.3rem + 2vw, 2.625rem);
+  --t-xxl: clamp(2.25rem, 1.3rem + 4.2vw, 4rem);
 
-  /* Formes et espace — angles nets comme les blocs du logo ; séparation au trait, aucune ombre */
-  --rayon-petit: 2px;   /* boutons, champs, étiquettes */
-  --rayon-grand: 0px;   /* cartes et photos : le carré institutionnel */
+  /* Formes — douces et arrondies */
+  --rayon-petit: 999px;  /* boutons et étiquettes en pilule */
+  --rayon-champ: 12px;
+  --rayon-grand: 20px;   /* cartes */
+  --rayon-photo: 16px;
+  --rayon-bloc: 32px;    /* grands blocs colorés */
+  --ombre: 0 1px 2px rgba(14,19,48,.04), 0 8px 24px -12px rgba(14,19,48,.14);
+  --ombre-forte: 0 2px 4px rgba(14,19,48,.05), 0 20px 40px -18px rgba(14,19,48,.25);
   --trait: 1px solid var(--bordure);
   --pas: 4px;
   --e-1: 8px; --e-2: 16px; --e-3: 24px; --e-4: 40px; --e-5: 64px; --e-6: 96px;
   --largeur: 1180px;
-  --decalage: 14px;     /* le bloc marine décalé derrière les photos, signature des visuels du cabinet */
+  --decalage: 14px;
 }
